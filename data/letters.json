@@ -1,0 +1,882 @@
+{
+  "places": {
+    "matra-vahak": {
+      "label": "Vowels",
+      "group": "mātarā vāhak",
+      "description": "Vowel carriers and vowels, the base for independent vowels."
+    },
+    "mul-varg": {
+      "label": "Fricatives",
+      "group": "mūl varg",
+      "description": "Air is pushed through a narrow gap, making friction."
+    },
+    "kavarg": {
+      "label": "Velars",
+      "group": "kavarg ṭollī",
+      "description": "Back of the tongue against the soft palate."
+    },
+    "cavarg": {
+      "label": "Affricates/Palatals",
+      "group": "cavarg ṭollī",
+      "description": "Middle of the tongue against the hard palate."
+    },
+    "tavarg-retroflex": {
+      "label": "Retroflexes",
+      "group": "ṭavarg ṭollī",
+      "description": "Tongue tip curled back, touching behind the gum ridge."
+    },
+    "tavarg-dental": {
+      "label": "Dentals",
+      "group": "tavarg ṭollī",
+      "description": "Tongue tip against the back of the upper teeth."
+    },
+    "pavarg": {
+      "label": "Labials",
+      "group": "pavarg ṭollī",
+      "description": "Both lips together."
+    },
+    "antim-toli": {
+      "label": "Sonorants",
+      "group": "antim ṭollī",
+      "description": "Air flows fairly freely, as in approximants and liquids."
+    },
+    "navin-toli": {
+      "label": "Supplementary letters",
+      "group": "navīn ṭollī",
+      "description": "Newer letters made with a dot below, used mostly for loanwords."
+    }
+  },
+  "letters": [
+    {
+      "id": "ura",
+      "order": 1,
+      "character": "ੳ",
+      "name": "oorhaa",
+      "sound": "Ou",
+      "letter_audio": "audio/oorhaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_ura.png",
+      "place": "matra-vahak",
+      "word": {
+        "gurmukhi": "ਊਠ",
+        "romanized": "ūṭh",
+        "english": "Camel",
+        "audio": "audio/words/word_ura.mp3"
+      }
+    },
+    {
+      "id": "a",
+      "order": 2,
+      "character": "ਅ",
+      "sign": null,
+      "sign_example": "ਕ",
+      "name": "airhaa",
+      "sound": "a",
+      "letter_audio": "audio/airhaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_a.png",
+      "place": "matra-vahak",
+      "word": {
+        "gurmukhi": "ਅੰਬ",
+        "romanized": "amb",
+        "english": "Mango",
+        "audio": "audio/words/word_a.mp3"
+      }
+    },
+    {
+      "id": "iri",
+      "order": 3,
+      "character": "ੲ",
+      "name": "eerhee",
+      "sound": "Ie",
+      "letter_audio": "audio/eerhee.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_iri.png",
+      "place": "matra-vahak",
+      "word": {
+        "gurmukhi": "ਇੱਟ",
+        "romanized": "iṭṭ",
+        "english": "Brick",
+        "audio": "audio/words/word_iri.mp3"
+      }
+    },
+    {
+      "id": "sa",
+      "order": 4,
+      "character": "ਸ",
+      "name": "sassaa",
+      "sound": "Sa",
+      "letter_audio": "audio/sassaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_sa.png",
+      "place": "mul-varg",
+      "word": {
+        "gurmukhi": "ਸੱਪ",
+        "romanized": "sapp",
+        "english": "Snake",
+        "audio": "audio/words/word_sa.mp3"
+      }
+    },
+    {
+      "id": "ha",
+      "order": 5,
+      "character": "ਹ",
+      "name": "haahaa",
+      "sound": "Ha",
+      "letter_audio": "audio/haahaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_ha.png",
+      "place": "mul-varg",
+      "word": {
+        "gurmukhi": "ਹਾਥੀ",
+        "romanized": "hāthī",
+        "english": "Elephant",
+        "audio": "audio/words/word_ha.mp3"
+      }
+    },
+    {
+      "id": "ka",
+      "order": 6,
+      "character": "ਕ",
+      "name": "kakkaa",
+      "sound": "Ka",
+      "letter_audio": "audio/kakkaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_ka.png",
+      "place": "kavarg",
+      "word": {
+        "gurmukhi": "ਕੇਲਾ",
+        "romanized": "kēlā",
+        "english": "Banana",
+        "audio": "audio/words/word_ka.mp3"
+      }
+    },
+    {
+      "id": "kha",
+      "order": 7,
+      "character": "ਖ",
+      "name": "khakhkhaa",
+      "sound": "Kha",
+      "letter_audio": "audio/khakhkhaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_kha.png",
+      "place": "kavarg",
+      "word": {
+        "gurmukhi": "ਖੇਤ",
+        "romanized": "khēt",
+        "english": "Field",
+        "audio": "audio/words/word_kha.mp3"
+      }
+    },
+    {
+      "id": "ga",
+      "order": 8,
+      "character": "ਗ",
+      "name": "gaggaa",
+      "sound": "Ga",
+      "letter_audio": "audio/gaggaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_ga.png",
+      "place": "kavarg",
+      "word": {
+        "gurmukhi": "ਗਾਂ",
+        "romanized": "gāṃ",
+        "english": "Cow",
+        "audio": "audio/words/word_ga.mp3"
+      }
+    },
+    {
+      "id": "gha",
+      "order": 9,
+      "character": "ਘ",
+      "name": "ghaggaa",
+      "sound": "Gha",
+      "letter_audio": "audio/ghaggaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_gha.png",
+      "place": "kavarg",
+      "word": {
+        "gurmukhi": "ਘੋੜਾ",
+        "romanized": "ghōṛā",
+        "english": "Horse",
+        "audio": "audio/words/word_gha.mp3"
+      }
+    },
+    {
+      "id": "nga",
+      "order": 10,
+      "character": "ਙ",
+      "name": "nganngaa",
+      "sound": "Nga",
+      "letter_audio": "audio/nganngaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_nga.png",
+      "place": "kavarg",
+      "word": {
+        "gurmukhi": null,
+        "romanized": null,
+        "english": null,
+        "audio": null
+      }
+    },
+    {
+      "id": "ca",
+      "order": 11,
+      "character": "ਚ",
+      "name": "chachchaa",
+      "sound": "Cha",
+      "letter_audio": "audio/chachchaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_ca.png",
+      "place": "cavarg",
+      "word": {
+        "gurmukhi": "ਚਾਹ",
+        "romanized": "cāh",
+        "english": "Tea",
+        "audio": "audio/words/word_ca.mp3"
+      }
+    },
+    {
+      "id": "cha",
+      "order": 12,
+      "character": "ਛ",
+      "name": "chhachhchhaa",
+      "sound": "Chha",
+      "letter_audio": "audio/chhachhchhaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_cha.png",
+      "place": "cavarg",
+      "word": {
+        "gurmukhi": "ਛਤਰੀ",
+        "romanized": "chatrī",
+        "english": "Umbrella",
+        "audio": "audio/words/word_cha.mp3"
+      }
+    },
+    {
+      "id": "ja",
+      "order": 13,
+      "character": "ਜ",
+      "name": "jajjaa",
+      "sound": "Ja",
+      "letter_audio": "audio/jajjaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_ja.png",
+      "place": "cavarg",
+      "word": {
+        "gurmukhi": "ਜੇਬ",
+        "romanized": "jēb",
+        "english": "Pocket",
+        "audio": "audio/words/word_ja.mp3"
+      }
+    },
+    {
+      "id": "jha",
+      "order": 14,
+      "character": "ਝ",
+      "name": "jhajjaa",
+      "sound": "Jha",
+      "letter_audio": "audio/jhajjaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_jha.png",
+      "place": "cavarg",
+      "word": {
+        "gurmukhi": "ਝਾੜੂ",
+        "romanized": "jhāṛū",
+        "english": "Broom",
+        "audio": "audio/words/word_jha.mp3"
+      }
+    },
+    {
+      "id": "nya",
+      "order": 15,
+      "character": "ਞ",
+      "name": "njannjaa",
+      "sound": "Nja",
+      "letter_audio": "audio/njannjaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_nya.png",
+      "place": "cavarg",
+      "word": {
+        "gurmukhi": "ਜੰਞ",
+        "romanized": "jaññ",
+        "english": "Marriage party",
+        "audio": "audio/words/word_nya.mp3"
+      }
+    },
+    {
+      "id": "tta",
+      "order": 16,
+      "character": "ਟ",
+      "name": "tainkaa",
+      "sound": "Ṭa",
+      "letter_audio": "audio/tainkaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_tta.png",
+      "place": "tavarg-retroflex",
+      "word": {
+        "gurmukhi": "ਟੋਪੀ",
+        "romanized": "ṭōpī",
+        "english": "Cap",
+        "audio": "audio/words/word_tta.mp3"
+      }
+    },
+    {
+      "id": "ttha",
+      "order": 17,
+      "character": "ਠ",
+      "name": "thaththaa",
+      "sound": "Ṭha",
+      "letter_audio": "audio/thaththaa1.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_ttha.png",
+      "place": "tavarg-retroflex",
+      "word": {
+        "gurmukhi": "ਠੰਢ",
+        "romanized": "ṭhaṇḍh",
+        "english": "Cold",
+        "audio": "audio/words/word_ttha.mp3"
+      }
+    },
+    {
+      "id": "dda",
+      "order": 18,
+      "character": "ਡ",
+      "name": "daddaa",
+      "sound": "Ḍa",
+      "letter_audio": "audio/daddaa1.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_dda.png",
+      "place": "tavarg-retroflex",
+      "word": {
+        "gurmukhi": "ਡਾਕਟਰ",
+        "romanized": "ḍākṭar",
+        "english": "Doctor",
+        "audio": "audio/words/word_dda.mp3"
+      }
+    },
+    {
+      "id": "ddha",
+      "order": 19,
+      "character": "ਢ",
+      "name": "dhaddaa",
+      "sound": "Ḍha",
+      "letter_audio": "audio/dhaddaa1.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_ddha.png",
+      "place": "tavarg-retroflex",
+      "word": {
+        "gurmukhi": "ਕਢਾਈ",
+        "romanized": "kaḍhāī",
+        "english": "Embroidery",
+        "audio": "audio/words/word_ddha.mp3"
+      }
+    },
+    {
+      "id": "nna",
+      "order": 20,
+      "character": "ਣ",
+      "name": "nhaanhaa",
+      "sound": "Ṇa",
+      "letter_audio": "audio/nhaanhaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_nna.png",
+      "place": "tavarg-retroflex",
+      "word": {
+        "gurmukhi": "ਕਣਕ",
+        "romanized": "kaṇak",
+        "english": "Wheat",
+        "audio": "audio/words/word_nna.mp3"
+      }
+    },
+    {
+      "id": "ta",
+      "order": 21,
+      "character": "ਤ",
+      "name": "tattaa",
+      "sound": "Ta",
+      "letter_audio": "audio/tattaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_ta.png",
+      "place": "tavarg-dental",
+      "word": {
+        "gurmukhi": "ਤਾਲਾ",
+        "romanized": "tālā",
+        "english": "Lock",
+        "audio": "audio/words/word_ta.mp3"
+      }
+    },
+    {
+      "id": "tha",
+      "order": 22,
+      "character": "ਥ",
+      "name": "thaththaa",
+      "sound": "Tha",
+      "letter_audio": "audio/thaththaa2.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_tha.png",
+      "place": "tavarg-dental",
+      "word": {
+        "gurmukhi": "ਪੱਥਰ",
+        "romanized": "patthar",
+        "english": "Stone",
+        "audio": "audio/words/word_tha.mp3"
+      }
+    },
+    {
+      "id": "da",
+      "order": 23,
+      "character": "ਦ",
+      "name": "daddaa",
+      "sound": "Da",
+      "letter_audio": "audio/daddaa2.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_da.png",
+      "place": "tavarg-dental",
+      "word": {
+        "gurmukhi": "ਦੁੱਧ",
+        "romanized": "duddh",
+        "english": "Milk",
+        "audio": "audio/words/word_da.mp3"
+      }
+    },
+    {
+      "id": "dha",
+      "order": 24,
+      "character": "ਧ",
+      "name": "dhaddaa",
+      "sound": "Dha",
+      "letter_audio": "audio/dhaddaa2.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_dha.png",
+      "place": "tavarg-dental",
+      "word": {
+        "gurmukhi": "ਧਾਗਾ",
+        "romanized": "dhāgā",
+        "english": "Thread",
+        "audio": "audio/words/word_dha.mp3"
+      }
+    },
+    {
+      "id": "na",
+      "order": 25,
+      "character": "ਨ",
+      "name": "nannaa",
+      "sound": "Na",
+      "letter_audio": "audio/nannaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_na.png",
+      "place": "tavarg-dental",
+      "word": {
+        "gurmukhi": "ਨਿੰਬੂ",
+        "romanized": "nimbū",
+        "english": "Lemon",
+        "audio": "audio/words/word_na.mp3"
+      }
+    },
+    {
+      "id": "pa",
+      "order": 26,
+      "character": "ਪ",
+      "name": "pappaa",
+      "sound": "Pa",
+      "letter_audio": "audio/pappaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_pa.png",
+      "place": "pavarg",
+      "word": {
+        "gurmukhi": "ਪੱਖਾ",
+        "romanized": "pakkhā",
+        "english": "Fan",
+        "audio": "audio/words/word_pa.mp3"
+      }
+    },
+    {
+      "id": "pha",
+      "order": 27,
+      "character": "ਫ",
+      "name": "phaphphaa",
+      "sound": "Pha",
+      "letter_audio": "audio/phaphphaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_pha.png",
+      "place": "pavarg",
+      "word": {
+        "gurmukhi": "ਫੁੱਲ",
+        "romanized": "phull",
+        "english": "Flower",
+        "audio": "audio/words/word_pha.mp3"
+      }
+    },
+    {
+      "id": "ba",
+      "order": 28,
+      "character": "ਬ",
+      "name": "babbaa",
+      "sound": "Ba",
+      "letter_audio": "audio/babbaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_ba.png",
+      "place": "pavarg",
+      "word": {
+        "gurmukhi": "ਬਿੱਲੀ",
+        "romanized": "billī",
+        "english": "Cat",
+        "audio": "audio/words/word_ba.mp3"
+      }
+    },
+    {
+      "id": "bha",
+      "order": 29,
+      "character": "ਭ",
+      "name": "bhabbaa",
+      "sound": "Bha",
+      "letter_audio": "audio/bhabbaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_bha.png",
+      "place": "pavarg",
+      "word": {
+        "gurmukhi": "ਭੁੱਖ",
+        "romanized": "bhukkh",
+        "english": "Hunger",
+        "audio": "audio/words/word_bha.mp3"
+      }
+    },
+    {
+      "id": "ma",
+      "order": 30,
+      "character": "ਮ",
+      "name": "mammaa",
+      "sound": "Ma",
+      "letter_audio": "audio/mammaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_ma.png",
+      "place": "pavarg",
+      "word": {
+        "gurmukhi": "ਮੋਰ",
+        "romanized": "mōr",
+        "english": "Peacock",
+        "audio": "audio/words/word_ma.mp3"
+      }
+    },
+    {
+      "id": "ya",
+      "order": 31,
+      "character": "ਯ",
+      "name": "yayyaa",
+      "sound": "Ya",
+      "letter_audio": "audio/yayyaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_ya.png",
+      "place": "antim-toli",
+      "word": {
+        "gurmukhi": "ਯਾਦਗਾਰ",
+        "romanized": "yādgār",
+        "english": "Souvenir, memorial",
+        "audio": "audio/words/word_ya.mp3"
+      }
+    },
+    {
+      "id": "ra",
+      "order": 32,
+      "character": "ਰ",
+      "name": "raaraa",
+      "sound": "Ra",
+      "letter_audio": "audio/raaraa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_ra.png",
+      "place": "antim-toli",
+      "word": {
+        "gurmukhi": "ਰੋਟੀ",
+        "romanized": "rōṭī",
+        "english": "Chapati",
+        "audio": "audio/words/word_ra.mp3"
+      }
+    },
+    {
+      "id": "la",
+      "order": 33,
+      "character": "ਲ",
+      "name": "lallaa",
+      "sound": "La",
+      "letter_audio": "audio/lallaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_la.png",
+      "place": "antim-toli",
+      "word": {
+        "gurmukhi": "ਲੱਸੀ",
+        "romanized": "lassī",
+        "english": "Whey",
+        "audio": "audio/words/word_la.mp3"
+      }
+    },
+    {
+      "id": "va",
+      "order": 34,
+      "character": "ਵ",
+      "name": "vavvaa",
+      "sound": "Va",
+      "letter_audio": "audio/vavvaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_va.png",
+      "place": "antim-toli",
+      "word": {
+        "gurmukhi": "ਵੇਚਣਾ",
+        "romanized": "vēcaṇā",
+        "english": "To sell",
+        "audio": "audio/words/word_va.mp3"
+      }
+    },
+    {
+      "id": "rra",
+      "order": 35,
+      "character": "ੜ",
+      "name": "rhaarhaa",
+      "sound": "Ṛa",
+      "letter_audio": "audio/rhaarhaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_rra.png",
+      "place": "antim-toli",
+      "word": {
+        "gurmukhi": "ਆੜੂ",
+        "romanized": "āṛū",
+        "english": "Peach",
+        "audio": "audio/words/word_rra.mp3"
+      }
+    },
+    {
+      "id": "sa-nukta",
+      "order": 36,
+      "character": "ਸ਼",
+      "name": "shashashaa",
+      "sound": "Sha",
+      "letter_audio": "audio/shashashaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_sa-nukta.png",
+      "place": "navin-toli",
+      "word": {
+        "gurmukhi": "ਸ਼ੇਰ",
+        "romanized": "shēr",
+        "english": "Tiger",
+        "audio": "audio/words/word_sa-nukta.mp3"
+      }
+    },
+    {
+      "id": "kha-nukta",
+      "order": 37,
+      "character": "ਖ਼",
+      "name": "khhakhhkhha",
+      "sound": "Khha",
+      "letter_audio": "audio/khhakhhkhha.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_kha-nukta.png",
+      "place": "navin-toli",
+      "word": {
+        "gurmukhi": "ਖ਼ੂਨ",
+        "romanized": "ḵẖūn",
+        "english": "Blood",
+        "audio": "audio/words/word_kha-nukta.mp3"
+      }
+    },
+    {
+      "id": "ga-nukta",
+      "order": 38,
+      "character": "ਗ਼",
+      "name": "ghagghaa",
+      "sound": "Ġa",
+      "letter_audio": "audio/ghagghaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_ga-nukta.png",
+      "place": "navin-toli",
+      "word": {
+        "gurmukhi": "ਕਾਗ਼ਜ਼",
+        "romanized": "kāġaz",
+        "english": "Paper",
+        "audio": "audio/words/word_ga-nukta.mp3"
+      }
+    },
+    {
+      "id": "ja-nukta",
+      "order": 39,
+      "character": "ਜ਼",
+      "name": "zazzaa",
+      "sound": "Za",
+      "letter_audio": "audio/zazzaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_ja-nukta.png",
+      "place": "navin-toli",
+      "word": {
+        "gurmukhi": "ਜ਼ਮੀਨ",
+        "romanized": "zamīn",
+        "english": "Land",
+        "audio": "audio/words/word_ja-nukta.mp3"
+      }
+    },
+    {
+      "id": "pha-nukta",
+      "order": 40,
+      "character": "ਫ਼",
+      "name": "faffaa",
+      "sound": "Fa",
+      "letter_audio": "audio/faffaa.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_pha-nukta.png",
+      "place": "navin-toli",
+      "word": {
+        "gurmukhi": "ਫ਼ਸਲ",
+        "romanized": "fasal",
+        "english": "Crop",
+        "audio": "audio/words/word_pha-nukta.mp3"
+      }
+    },
+    {
+      "id": "la-nukta",
+      "order": 41,
+      "character": "ਲ਼",
+      "name": "lallaa",
+      "sound": "Ḷa",
+      "letter_audio": "audio/lallaadot.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_la-nukta.png",
+      "place": "navin-toli",
+      "word": {
+        "gurmukhi": "ਮੂਲ਼ੀ",
+        "romanized": "mūḷī",
+        "english": "Radish",
+        "audio": "audio/words/word_la-nukta.mp3"
+      }
+    }
+  ],
+  "vowels": [
+    {
+      "id": "vowel-kanna",
+      "order": 1,
+      "character": "ਆ",
+      "sign": "ਾ",
+      "sign_example": "ਕਾ",
+      "name": "kannā",
+      "name_gurmukhi": "ਕੰਨਾ",
+      "sound": "ā",
+      "letter_audio": "audio/002_airhaa_kanna.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_vowel-kanna.png",
+      "place": null,
+      "word": {
+        "gurmukhi": "ਆਟਾ",
+        "romanized": "āṭā",
+        "english": "Flour",
+        "audio": "audio/words/word_vowel-kanna.mp3"
+      }
+    },
+    {
+      "id": "vowel-sihari",
+      "order": 2,
+      "character": "ਇ",
+      "sign": "ਿ",
+      "sign_example": "ਕਿ",
+      "name": "siā̀rī",
+      "name_gurmukhi": "ਸਿਹਾਰੀ",
+      "sound": "i",
+      "letter_audio": "audio/003_eerhee_sihari.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_vowel-sihari.png",
+      "place": null,
+      "word": {
+        "gurmukhi": "ਇਮਲੀ",
+        "romanized": "imalī",
+        "english": "Tamarind",
+        "audio": "audio/words/word_vowel-sihari.mp3"
+      }
+    },
+    {
+      "id": "vowel-bihari",
+      "order": 3,
+      "character": "ਈ",
+      "sign": "ੀ",
+      "sign_example": "ਕੀ",
+      "name": "biā̀rī",
+      "name_gurmukhi": "ਬਿਹਾਰੀ",
+      "sound": "ī",
+      "letter_audio": "audio/004_eerhee_bihari.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_vowel-bihari.png",
+      "place": null,
+      "word": {
+        "gurmukhi": "ਪਾਣੀ",
+        "romanized": "pāṇī",
+        "english": "Water",
+        "audio": "audio/words/word_vowel-bihari.mp3"
+      }
+    },
+    {
+      "id": "vowel-aunkar",
+      "order": 4,
+      "character": "ਉ",
+      "sign": "ੁ",
+      "sign_example": "ਕੁ",
+      "name": "auṅkaṛă",
+      "name_gurmukhi": "ਔਂਕੜ",
+      "sound": "u",
+      "letter_audio": "audio/005_oorhaa_aunkar.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_vowel-aunkar.png",
+      "place": null,
+      "word": {
+        "gurmukhi": "ਧੁੱਪ",
+        "romanized": "dhupp",
+        "english": "Sunshine",
+        "audio": "audio/words/word_vowel-aunkar.mp3"
+      }
+    },
+    {
+      "id": "vowel-dulainkar",
+      "order": 5,
+      "character": "ਊ",
+      "sign": "ੂ",
+      "sign_example": "ਕੂ",
+      "name": "dulaiṅkaṛă",
+      "name_gurmukhi": "ਦੁਲੈਂਕੜ",
+      "sound": "ū",
+      "letter_audio": "audio/006_oorhaa_dulainkar.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_vowel-dulainkar.png",
+      "place": null,
+      "word": {
+        "gurmukhi": "ਚੂਹਾ",
+        "romanized": "cūhā",
+        "english": "Rat",
+        "audio": "audio/words/word_vowel-dulainkar.mp3"
+      }
+    },
+    {
+      "id": "vowel-lava",
+      "order": 6,
+      "character": "ਏ",
+      "sign": "ੇ",
+      "sign_example": "ਕੇ",
+      "name": "lā̃/lāvā̃",
+      "name_gurmukhi": "ਲਾਂ/ਲਾਵਾਂ",
+      "sound": "ē",
+      "letter_audio": "audio/007_eerhee_lava.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_vowel-lava.png",
+      "place": null,
+      "word": {
+        "gurmukhi": "ਤੇਲ",
+        "romanized": "tēl",
+        "english": "Oil",
+        "audio": "audio/words/word_vowel-lava.mp3"
+      }
+    },
+    {
+      "id": "vowel-dulava",
+      "order": 7,
+      "character": "ਐ",
+      "sign": "ੈ",
+      "sign_example": "ਕੈ",
+      "name": "dulāvā̃",
+      "name_gurmukhi": "ਦੁਲਾਵਾਂ",
+      "sound": "ai",
+      "letter_audio": "audio/008_airhaa_dulava.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_vowel-dulava.png",
+      "place": null,
+      "word": {
+        "gurmukhi": "ਐਤਵਾਰ",
+        "romanized": "aitvār",
+        "english": "Sunday",
+        "audio": "audio/words/word_vowel-dulava.mp3"
+      }
+    },
+    {
+      "id": "vowel-hora",
+      "order": 8,
+      "character": "ਓ",
+      "sign": "ੋ",
+      "sign_example": "ਕੋ",
+      "name": "hōṛā",
+      "name_gurmukhi": "ਹੋੜਾ",
+      "sound": "ō",
+      "letter_audio": "audio/009_oorhaa_hora.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_vowel-hora.png",
+      "place": null,
+      "word": {
+        "gurmukhi": "ਸੋਨਾ",
+        "romanized": "sōnā",
+        "english": "Gold",
+        "audio": "audio/words/word_vowel-hora.mp3"
+      }
+    },
+    {
+      "id": "vowel-kanaura",
+      "order": 9,
+      "character": "ਔ",
+      "sign": "ੌ",
+      "sign_example": "ਕੌ",
+      "name": "kanauṛā",
+      "name_gurmukhi": "ਕਨੌੜਾ",
+      "sound": "au",
+      "letter_audio": "audio/010_airhaa_kanaura.mp3",
+      "handwritten_image": "handwritten-font/images/handwritten_vowel-kanaura.png",
+      "place": null,
+      "word": {
+        "gurmukhi": "ਚੌਲ਼",
+        "romanized": "cauḷ",
+        "english": "Rice",
+        "audio": "audio/words/word_vowel-kanaura.mp3"
+      }
+    }
+  ]
+}

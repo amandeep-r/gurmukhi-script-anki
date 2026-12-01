@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Third-party files you download yourself; not redistributed here (see README)
+handwritten-font/raajaa/
+handwritten-font/raajaa.zip
+data/Punjabi_Picture_Words_Fluent_Forever_Style.apkg
