@@ -6,6 +6,15 @@ Anki flashcards for learning the Gurmukhi script (used to write Punjabi): 38 con
 
 The deck is generated from a single data file, [data/letters.json](data/letters.json), by a few small Python scripts, so every field can be edited, checked and rebuilt.
 
+## Motivation
+
+``` txt
+"Unlike you, at least he can speak his own language."
+An attack on character.
+Sweet center acknowledging belonging,
+dipped in bitter comparision.
+```
+
 ## Cards
 
 Each consonant and vowel has two cards (100 in total):
