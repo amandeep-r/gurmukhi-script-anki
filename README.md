@@ -29,7 +29,7 @@ Parts with no data are hidden. The three vowel carriers ੳ ਅ ੲ count as vow
 
 ## Use the deck
 
-You don't need to build anything to use the deck. Download the ready-made file [Punjabi Gurmukhi Script (with Audio).apkg](build/Punjabi%20Gurmukhi%20Script%20%28with%20Audio%29.apkg) (on GitHub, open the link and click the download button), then open Anki, choose **File > Import** and pick the downloaded file. The font, the picture-words deck and the Python scripts are only needed if you want to rebuild the deck. Because the deck contains third-party recordings, use it for personal study (see [Licensing and credits](#licensing-and-credits)).
+You don't need to build anything to use the deck. Download the ready-made `.apkg` file from the [latest release](https://github.com/amandeep-r/gurmukhi-script-anki/releases/latest), then open Anki, choose **File > Import** and pick the downloaded file. The font, the picture-words deck and the Python scripts are only needed if you want to rebuild the deck. Because the deck contains third-party recordings, use it for personal study (see [Licensing and credits](#licensing-and-credits)).
 
 After changing the data, rebuild and import again: the same notes are updated and review history is kept. If the card design changed, choose to update note types in the import dialog.
 
